@@ -58,13 +58,41 @@ class A01pageUi extends StatelessWidget {
               Padding(
                 padding: EdgeInsets.only(left: 35.0, right: 35.0),
                 child: Text(
-                  'Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum ab, et placeat dolor, blanditiis repudiandae odit perspiciatis provident perferendis quae saepe voluptates obcaecati eligendi, iure ipsam. Vel non harum nobis, quibusdam neque ipsum corporis, illo, expedita quos eius voluptate eos tempora dicta veritatis corrupti. Inventore dolores consequuntur quisquam quos tenetur, autem reiciendis, corporis veniam omnis exercitationem aperiam maxime magni sit earum aut! Aliquid maiores sit sequi accusamus quisquam dolore deleniti facere quasi rem vero, consequuntur nostrum, amet ratione recusandae neque voluptate mollitia, aliquam adipisci! Minima rem qui tempore? Repellat sed ipsum repellendus eveniet animi similique ullam eos, perferendis officia recusandae?',
+                  'Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis eum dolorum voluptatibus, autem voluptate laudantium consectetur adipisci? Veritatis corrupti necessitatibus earum quibusdam est vero minus maxime nam eligendi inventore fugiat nemo harum laborum quo quidem quisquam, amet distinctio tempora a odio fugit numquam id similique? Assumenda fuga laborum at repellat similique delectus eligendi ducimus unde eveniet debitis. Illum corporis doloribus soluta delectus asperiores fugit ducimus quod dolore. Aut molestiae et provident aperiam. Voluptatibus praesentium ipsum ut officia nam atque! Ex.',
                   textAlign: TextAlign.center,
                   style: TextStyle(fontSize: 13.0, color: Color(0xFF464444)),
                 ),
               ),
               SizedBox(height: 50.0),
-
+              //สร้างปุ่มแนวนอน
+              Padding(
+                padding: EdgeInsets.only(left: 15.0, right: 15.0),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: ElevatedButton(
+                        onPressed: () {},
+                        child: Text('Sign in'),
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: Color(0xFFF89AEE),
+                          fixedSize: Size.fromHeight(65.0),
+                        ),
+                      ),
+                    ),
+                    SizedBox(width: 20.0),
+                    Expanded(
+                      child: ElevatedButton(
+                        onPressed: () {},
+                        child: Text('Register'),
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: Color(0xFFF3f3f3),
+                          fixedSize: Size.fromHeight(65.0),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
             ],
           ),
         ),
