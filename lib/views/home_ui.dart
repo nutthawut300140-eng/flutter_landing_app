@@ -46,7 +46,7 @@ class HomeUi extends StatelessWidget {
         //onPressed ทำหน้าที่เมื่อใช้นิ้วแตะปัดไปที่ปุ่มจะทำงานตามที่กำหนด
         onPressed:() {
           //Navigator.push เป็นการเรียกใช้หน้าต่างใหม่
-          Navigator.push(context, MaterialPageRoute(builder: (context) => A02pageUi()));
+          Navigator.push(context, MaterialPageRoute(builder: (context) => A01pageUi()));
         },
         style: ElevatedButton.styleFrom(
           backgroundColor: Color(0xFF1F41BB), //สีพื้นหลังปุ่ม
