@@ -10,6 +10,10 @@ class A02pageUi extends StatefulWidget {
 class _A02pageUiState extends State<A02pageUi> {
   @override
   Widget build(BuildContext context) {
-    return const Scaffold();
+    return const Scaffold(
+      //พื้นหลังสีขาว
+      backgroundColor: Colors.white,
+      
+    );
   }
 }

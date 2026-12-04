@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'a02page_ui.dart';
 
 class A01pageUi extends StatelessWidget {
   const A01pageUi({super.key});
@@ -82,7 +83,8 @@ class A01pageUi extends StatelessWidget {
                     SizedBox(width: 20.0),
                     Expanded(
                       child: ElevatedButton(
-                        onPressed: () {},
+                        //Navigator.push เป็นการเรียกใช้หน้าต่างใหม่
+                        onPressed: () {Navigator.push(context, MaterialPageRoute(builder: (context) => A02pageUi()));},
                         child: Text('Register'),
                         style: ElevatedButton.styleFrom(
                           backgroundColor: Color(0xFFF3f3f3),

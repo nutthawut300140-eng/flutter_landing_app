@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'a01page_ui.dart';
-import 'a02page_ui.dart';
+
 class HomeUi extends StatelessWidget {
   const HomeUi({super.key});
 
