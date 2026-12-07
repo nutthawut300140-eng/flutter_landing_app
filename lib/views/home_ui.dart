@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'a01page_ui.dart';
+import 'b01page_ui.dart';
 
 class HomeUi extends StatelessWidget {
   const HomeUi({super.key});
@@ -46,7 +47,7 @@ class HomeUi extends StatelessWidget {
         //onPressed ทำหน้าที่เมื่อใช้นิ้วแตะปัดไปที่ปุ่มจะทำงานตามที่กำหนด
         onPressed:() {
           //Navigator.push เป็นการเรียกใช้หน้าต่างใหม่
-          Navigator.push(context, MaterialPageRoute(builder: (context) => A01pageUi()));
+          Navigator.push(context, MaterialPageRoute(builder: (context) => B01pageUi()));
         },
         style: ElevatedButton.styleFrom(
           backgroundColor: Color(0xFF1F41BB), //สีพื้นหลังปุ่ม
